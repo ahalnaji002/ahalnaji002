@@ -11,7 +11,7 @@ Building reliable backend systems, REST APIs, and practical full-stack applicati
 
 I'm a Computer Engineering student based in Palestine, passionate about building reliable backend systems, REST APIs, and practical full-stack applications.
 
-I work primarily with **Node.js, Express.js, Laravel, MySQL, and PostgreSQL**, with frontend experience using React and Next.js.
+I work primarily with **NestJS, TypeScript, PostgreSQL, and Prisma**, and have also built backends with Express.js and Laravel, with frontend experience using React and Next.js.
 
 I'm open to **remote internship and junior-level job opportunities** in Software Engineering, Backend Development, and Full-Stack Development, where I can contribute to real-world projects, collaborate with experienced teams, and continue growing professionally.
 
@@ -25,21 +25,30 @@ I'm open to **remote internship and junior-level job opportunities** in Software
 
 ## 🛠 Tech Stack
 
-**Backend:** Node.js · Express.js · Laravel · PHP · REST APIs
+**Backend (Primary):** NestJS · Node.js · TypeScript · REST APIs
+
+**Backend (Also worked with):** Express.js · Laravel · PHP
 
 **Frontend:** JavaScript · TypeScript · React · Next.js · HTML · CSS · Tailwind CSS
 
-**Databases:** MySQL · PostgreSQL · Prisma · Knex.js
+**Databases:** PostgreSQL · Prisma · MySQL · Knex.js
 
-**Tools:** Git · GitHub · Postman · Jira
+**Tools:** Git · GitHub · Docker · Postman · Jira
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,php,js,ts,react,nextjs,html,css,tailwind,mysql,postgres,prisma,git,github,postman" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=nestjs,nodejs,ts,postgres,prisma,express,laravel,php,js,react,nextjs,html,css,tailwind,mysql,docker,git,github,postman" alt="Tech stack icons" />
 </p>
 
 ---
 
 ## 📌 Featured Projects
+
+### 🎓 Gaza Talent Connect
+**NestJS · TypeScript · PostgreSQL · Prisma · JWT · Swagger**
+
+Backend API for discovering and showcasing student talent in Gaza, with JWT authentication, student profiles, skills and projects management, public profile discovery, private company feedback, and interactive OpenAPI documentation.
+
+[Explore Gaza Talent Connect](https://github.com/ahalnaji002/gaza-talent-connect)
 
 ### 🏥 Healthcare Conflict Management System (HCMS)
 **Node.js · Express.js · MySQL · Knex.js**
