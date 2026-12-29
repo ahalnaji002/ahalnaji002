@@ -17,7 +17,7 @@ I'm open to **remote internship and junior-level job opportunities** in Software
 
 - 🎓 Computer Engineering student — expected graduation: January 2027
 - 💻 Focused on backend engineering, API design, databases, and application security
-- 🤝 Experience collaborating on software projects and leading an eight-member development team
+- 🤝 Experience collaborating on software projects and leading a 4-member team
 - 🌍 Based in Palestine and open to remote opportunities
 - 📚 Continuously learning and improving my software engineering skills
 
@@ -51,9 +51,9 @@ Backend API for discovering and showcasing student talent in Gaza, with JWT auth
 [Explore Gaza Talent Connect](https://github.com/ahalnaji002/gaza-talent-connect)
 
 ### 🏥 Healthcare Conflict Management System (HCMS)
-**Node.js · Express.js · MySQL · Knex.js**
+**Node.js · Express 5 · MySQL · Knex.js · React · Tailwind CSS**
 
-Backend system supporting healthcare workflows, user authentication, role-based access control, patient management, and treatment-related operations.
+Graduation project connecting patients, doctors, NGOs and administrators. REST API with 118 operations, JWT, role and ownership-based authorization and 600+ automated tests, plus a bilingual (Arabic/English) React frontend with Playwright tests and GitHub Actions CI.
 
 [Explore HCMS Backend](https://github.com/ahalnaji002/HCMS-Backend)
 
